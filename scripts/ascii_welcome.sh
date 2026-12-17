@@ -35,8 +35,9 @@ cat << 'EOF'
 EOF
 
 # Display system information
-echo
-echo "User: $(whoami 2>/dev/null || echo 'Unknown User')"
-echo "Date: $(date 2>/dev/null || echo 'Unknown Date')"
-echo
+#echo
+#echo "User: $(whoami 2>/dev/null || echo 'Unknown User')"
+#echo "Machine: Apple Macbook Air - M1 2019"
+#echo "Date: $(date 2>/dev/null || echo 'Unknown Date')"
+#echo
 
